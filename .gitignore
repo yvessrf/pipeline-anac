@@ -1,0 +1,15 @@
+# Ambientes virtuais
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Dados locais (ficarão guardados só na sua máquina)
+data/
+*.csv
+*.parquet
+
+# IDEs e Sistema
+.vscode/
+.idea/
+.DS_Store
